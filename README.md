@@ -1,4 +1,4 @@
-# AWS 完全サーバーレス Web API 基盤構築（API Gateway / AWS Lambda / DynamoDB）
+<img width="1737" height="735" alt="FireShot Capture 669 - 項目 - Amazon DynamoDB Management Console - DynamoDB - New Project_ -  562984408789-qirshxud ap-northeast-1 console aws amazon com" src="https://github.com/user-attachments/assets/9832c722-c708-4035-8ab3-5cdc8283d26c" /># AWS 完全サーバーレス Web API 基盤構築（API Gateway / AWS Lambda / DynamoDB）
 
 ## 1. プロジェクト概要
 常時稼働サーバー（EC2等）のアイドルタイムによる無駄なコストやOS管理負荷をゼロにするため、リクエスト駆動で処理を実行する完全サーバーレス構成のWeb API基盤を CloudFormation（YAML）で一気通貫でコード化（IaC）しました。
@@ -42,3 +42,4 @@ flowchart LR
 ## 5. 動作確認エビデンス
 <img width="1737" height="735" alt="FireShot Capture 667 -  -  cvgaixt4h3 execute-api ap-northeast-1 amazonaws com" src="https://github.com/user-attachments/assets/abd6dad0-bfa3-4160-aba1-de783ee3ed04" />
 <img width="1737" height="735" alt="FireShot Capture 668 -  -  cvgaixt4h3 execute-api ap-northeast-1 amazonaws com" src="https://github.com/user-attachments/assets/f38a7cb7-51db-42c7-bc9f-b3a6e86ecf62" />
+<img width="1737" height="735" alt="FireShot Capture 669 - 項目 - Amazon DynamoDB Management Console - DynamoDB - New Project_ -  562984408789-qirshxud ap-northeast-1 console aws amazon com" src="https://github.com/user-attachments/assets/0604e36f-e780-4a2e-8901-9e52ff44245b" />
